@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "packageName": "com.fitcalendar.app",
-  "version": "2.15.0",
-  "versionCode": 34,
-  "notes": "底栏重新设计为圆角悬浮导航，图标和文字一起高亮。切换时背景滑向新位置，连续点击可以中途改变方向。横屏自动降低导航高度，保留底部手势空间。\n\n调整训练日历、饮食、趋势、动作库、设置和记录表单的间距。月度汇总和饮食进度采用更柔和的层次，窄屏保留紧凑排版。\n\n为趋势区间、图表类型、显示模式和动作详情增加滑动选中效果。菜单展开、收起与弹窗进出采用不同节奏，动效跟随系统及应用设置。",
-  "bytes": 99843916,
-  "sha256": "466b0dfa748bea7c701841f96de1ce0ff018164fa89d1611d7109824c0f9b508",
-  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-34/fitcalendar-beta-34-466b0dfa748bea7c.apk"
+  "version": "2.15.1",
+  "versionCode": 35,
+  "notes": "重绘全部 10 个训练项目图标，以浅色轮廓和柔和彩色肌群标记区分训练部位。手臂、肱二头肌和肱三头肌使用不同姿势，核心与腹肌分别强调腰侧和腹部正面，有氧改用心跳图案。\n\n日历同一天记录多个项目时自动使用简化图标，每行最多两个。同步更新训练选择、肌群图例、计划和记录标签，适配浅色与深色模式。",
+  "bytes": 99747854,
+  "sha256": "34e47a1c2141fe08288fc3c55b34c2f107972a0e204282a739bc02f90579221d",
+  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-35/fitcalendar-beta-35-34e47a1c2141fe08.apk"
 }
