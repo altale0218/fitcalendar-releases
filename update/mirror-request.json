@@ -1,6 +1,6 @@
 {
   "channel": "beta",
   "source": "cloudflare",
-  "versionCode": 34,
-  "sha256": "466b0dfa748bea7c701841f96de1ce0ff018164fa89d1611d7109824c0f9b508"
+  "versionCode": 35,
+  "sha256": "34e47a1c2141fe08288fc3c55b34c2f107972a0e204282a739bc02f90579221d"
 }
