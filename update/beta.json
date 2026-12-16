@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "packageName": "com.fitcalendar.app",
-  "version": "2.11.2",
-  "versionCode": 29,
-  "notes": "更换蝴蝶机夹胸和标准俯卧撑的 720p 横屏示范及封面。蝴蝶机可看清两侧肩肘，俯卧撑从斜侧看完整身体排列。两段均有中文、英文和西班牙文字幕。\n\n加入教程续播、从头播放和章节跳转。动作库支持筛选离线视频，并补充前平举、屈膝收腹、哑铃弯举和反向蝴蝶机等示范及参考。\n\n窄屏两行即可选择所有训练部位。动作和组次在计时工具前面，保存按钮留在当前屏幕，弹出键盘时会让出输入空间。「沿用上次训练」按当前日期取最近一次的训练动作和组次。日期、统计和饮食卡片更容易看清。",
-  "bytes": 99538504,
-  "sha256": "60aa2be8de91dcd0c5427d7314bfe25495b1c37cf496e211157b94f2d5a73924",
-  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-29/fitcalendar-beta-29-60aa2be8de91dcd0.apk"
+  "version": "2.12.0",
+  "versionCode": 30,
+  "notes": "安卓端重做了动作播放器。轻触画面可播放或暂停，播放中长按临时切到 2 倍速，松开恢复原速。支持拖动进度、循环、全屏及 0.5～2 倍速。\n\n字幕在画面下方独立显示。点字幕图标可切换中文、英文或西班牙文，放大字号或隐藏字幕，重开后保留偏好。\n\n新增跑步机和斜轨腿举示范，换上更清楚的锤式弯举画面。调整了日历肌群标记、导航图标、表单和动作列表的字号与间距，优化了开屏、页面切换和菜单动效。",
+  "bytes": 99316655,
+  "sha256": "af592d3a708acb59113fc656acea4b8e9b8204ef9df58afddf9e55bc8255b3af",
+  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-30/fitcalendar-beta-30-af592d3a708acb59.apk"
 }
