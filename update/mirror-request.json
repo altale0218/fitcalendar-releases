@@ -1,6 +1,6 @@
 {
   "channel": "beta",
-  "source": "gitee",
+  "source": "cloudflare",
   "versionCode": 30,
   "sha256": "af592d3a708acb59113fc656acea4b8e9b8204ef9df58afddf9e55bc8255b3af"
 }
