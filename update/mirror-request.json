@@ -1,5 +1,6 @@
 {
   "channel": "beta",
-  "versionCode": 15,
-  "sha256": "5cf8cc9f9cb2bbaea3de27e174e519406921a1a3a21ad0a12ad0e6291e0f33d5"
+  "source": "gitee",
+  "versionCode": 30,
+  "sha256": "af592d3a708acb59113fc656acea4b8e9b8204ef9df58afddf9e55bc8255b3af"
 }
