@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "packageName": "com.fitcalendar.app",
-  "version": "2.12.0",
-  "versionCode": 30,
-  "notes": "安卓端重做了动作播放器。轻触画面可播放或暂停，播放中长按临时切到 2 倍速，松开恢复原速。支持拖动进度、循环、全屏及 0.5～2 倍速。\n\n字幕在画面下方独立显示。点字幕图标可切换中文、英文或西班牙文，放大字号或隐藏字幕，重开后保留偏好。\n\n新增跑步机和斜轨腿举示范，换上更清楚的锤式弯举画面。调整了日历肌群标记、导航图标、表单和动作列表的字号与间距，优化了开屏、页面切换和菜单动效。",
-  "bytes": 99316655,
-  "sha256": "af592d3a708acb59113fc656acea4b8e9b8204ef9df58afddf9e55bc8255b3af",
-  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-30/fitcalendar-beta-30-af592d3a708acb59.apk"
+  "version": "2.13.0",
+  "versionCode": 31,
+  "notes": "安卓界面更新。原生顶栏和底部导航会跟随主题与系统明暗模式，切换页面时选中标记平滑移动。训练、饮食和趋势页可直接从顶栏添加记录。\n\n月度训练汇总移到日历上方，点击日期就能查看计划与记录。饮食页用进度环显示热量摄入，趋势页增加曲线和柱状图动效。动作库、字幕、表单、设置和开屏统一了间距与字号。\n\n日期选择改用安卓日历，长列表使用跟随主题的原生底部选择面板。优化键盘、屏幕边缘、横竖屏与减少动态效果适配。",
+  "bytes": 99280106,
+  "sha256": "ec5dbd743f06351d8e66b0ea63d8fa9ec75ebd7a50e49e738dbc6d468cf23142",
+  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-31/fitcalendar-beta-31-ec5dbd743f06351d.apk"
 }
