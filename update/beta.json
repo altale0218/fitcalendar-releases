@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "packageName": "com.fitcalendar.app",
-  "version": "2.13.1",
-  "versionCode": 32,
-  "notes": "调整安卓底部导航的四个图标，使图标中心与滑动选中背景对齐。为文字和图标留出上下间距，适配不同屏幕密度与字体大小。\n\n沿用 2.13.0 的原生顶栏、日期选择、底部面板和页面动效。日历集中显示训练天数、时长与消耗，饮食页增加摄入进度环，趋势页支持图表切换。",
-  "bytes": 99243559,
-  "sha256": "4d8605cb70ec1f68a434914109ecd71d4ccf5df96b58bed262638ef5ddc39fb9",
-  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-32/fitcalendar-beta-32-4d8605cb70ec1f68.apk"
+  "version": "2.14.0",
+  "versionCode": 33,
+  "notes": "视频可以横滑定位，松手跳到预览时间。支持逐句切换、单句循环和双语字幕，保留长按两倍速。横屏时画面和字幕并排显示。\n\n新增侧平板支撑近景、杠铃弯举正面两个高清机位。重新剪辑七段示范，减少黑边和无关背景。动作库新增「只看高清」筛选。\n\n底部选中标记跟随点击平滑移动，连续切页减少重复动画。改进日期选择、热量进度环、筛选和菜单动效。",
+  "bytes": 99752195,
+  "sha256": "9e0b5cc3430958d2e894f3f32714ddfc3e4e27ee4ad24a0613cf4b7d8460ef3a",
+  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-33/fitcalendar-beta-33-9e0b5cc3430958d2.apk"
 }
