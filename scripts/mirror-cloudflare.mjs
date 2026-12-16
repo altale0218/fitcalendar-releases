@@ -5,7 +5,8 @@ const repo = 'altale0218/fitcalendar-releases';
 const branch = 'main';
 const origin = new URL('https://fitcalendar-updates.pages.dev/');
 const githubCatalog = new URL('https://raw.githubusercontent.com/' + repo + '/' + branch + '/update/');
-const apkMaxBytes = 25 * 1024 * 1024;
+// Pages streams multipart APKs. Apply the same total size limit as the Android updater.
+const apkMaxBytes = 200 * 1024 * 1024;
 
 async function download(url) {
   const response = await fetch(url, {
