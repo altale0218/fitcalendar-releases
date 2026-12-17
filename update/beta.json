@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "beta",
   "packageName": "com.fitcalendar.app",
-  "version": "2.15.1",
-  "versionCode": 35,
-  "notes": "重绘全部 10 个训练项目图标，以浅色轮廓和柔和彩色肌群标记区分训练部位。手臂、肱二头肌和肱三头肌使用不同姿势，核心与腹肌分别强调腰侧和腹部正面，有氧改用心跳图案。\n\n日历同一天记录多个项目时自动使用简化图标，每行最多两个。同步更新训练选择、肌群图例、计划和记录标签，适配浅色与深色模式。",
-  "bytes": 99747854,
-  "sha256": "34e47a1c2141fe08288fc3c55b34c2f107972a0e204282a739bc02f90579221d",
-  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-35/fitcalendar-beta-35-34e47a1c2141fe08.apk"
+  "version": "2.16.0",
+  "versionCode": 36,
+  "notes": "桌面图标改为浅蓝底、薄荷绿日历和深蓝哑铃，开屏与设置页同步更新。\n\n从本版开始，确认下载后，更新包通过校验就会引导进入系统安装。缺少安装权限时会说明授权步骤，授权后返回可继续安装。正在填写记录、查看动作或切到后台时，会等当前操作结束或回到前台再提示。\n\n安装仍需在系统界面确认。选择稍后安装或取消时，安装包继续保留在「设置 → 应用更新」。",
+  "bytes": 99748874,
+  "sha256": "93177cf4d5e74c4c0a5989cf8764c0741bf8596ec15b739f272357453f3c5e80",
+  "url": "https://github.com/altale0218/fitcalendar-releases/releases/download/fitcalendar-beta-36/fitcalendar-beta-36-93177cf4d5e74c4c.apk"
 }
